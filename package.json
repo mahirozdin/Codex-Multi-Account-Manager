@@ -1,0 +1,22 @@
+{
+  "name": "codex-multi-account-switcher",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "npm run build -w @codex-switcher/shared && concurrently -n server,web -c blue,green \"npm:dev -w @codex-switcher/server\" \"npm:dev -w @codex-switcher/web\"",
+    "build": "npm run build -w @codex-switcher/shared && npm run build -w @codex-switcher/server && npm run build -w @codex-switcher/web",
+    "test": "npm run build -w @codex-switcher/shared && npm run test -w @codex-switcher/server && npm run test -w @codex-switcher/web",
+    "lint": "npm run build -w @codex-switcher/shared && npm run lint -w @codex-switcher/server && npm run lint -w @codex-switcher/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

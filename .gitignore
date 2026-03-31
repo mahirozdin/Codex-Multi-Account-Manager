@@ -1,0 +1,35 @@
+﻿node_modules
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs/
+
+# env
+.env
+.env.*
+
+# build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# local runtime
+.codex-switcher/
+.vault/
+.cache/
+.tmp/
+tmp/
+
+# os
+.DS_Store
+Thumbs.db
+
+# app auth snapshots and codex homes
+vault.enc
+**/vault.enc
+**/.codex-home*
+**/runtime-codehomes/
