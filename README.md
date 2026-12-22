@@ -1,5 +1,30 @@
 # Codex Multi-Account Web Switcher
 
+> [!WARNING]
+> **This project is no longer maintained.** There will be no new features, bug fixes, or security updates.
+>
+> **Use [T3 Code](https://github.com/pingdotgg/t3code) instead.** It is open source, actively maintained, and covers similar needs with many more features.
+
+## Use T3 Code Instead
+
+[T3 Code](https://t3.codes) is an open-source app for running coding agents such as Codex and Claude Code from one interface.
+
+- **Multiple Codex accounts:** add separate accounts, such as work and personal, and choose between them in the model picker, even in the middle of a thread.
+- **Usage limits:** see the 5-hour and weekly limits of your Codex CLI subscription sign-ins.
+- **More than Codex:** also works with Claude Code, OpenCode, Grok Build, Antigravity, and other agents.
+- **More platforms:** desktop apps for macOS, Windows, and Linux, plus web, iOS, and Android.
+- **Built-in Git workflow:** worktrees, diff review, commits, and pull requests.
+
+**Get started:** [Download](https://t3.codes/download) · [Set up multiple Codex accounts](https://github.com/pingdotgg/t3code/blob/main/docs/user/providers-codex.md#use-multiple-accounts) · [Documentation](https://github.com/pingdotgg/t3code/blob/main/docs/README.md)
+
+T3 Code does not switch accounts automatically when one reaches its limit; you choose the account yourself. There is no import from this project, so sign in to each account again in T3 Code.
+
+T3 Code is a separate project by T3 Tools, Inc. This repository is not affiliated with it.
+
+---
+
+The original documentation is kept below for reference.
+
 A fast **Codex account switcher** for **Codex App + Codex CLI** with a simple web UI.
 
 This project helps you manage multiple personal Codex accounts, switch active accounts, and monitor rate-limit windows from one place.  
@@ -99,23 +124,11 @@ npm run lint   # TypeScript checks
 - Verified with **Codex App latest available build at test time (March 31, 2026)**.
 - **Not yet tested on macOS or Linux**.
 
-If you use macOS/Linux and can validate behavior, please open an issue or PR so we can document compatibility quickly.
+## Support and Contributing
 
-## Issues and Support
+This project is no longer maintained, so issues and pull requests are not being reviewed. You are welcome to fork the code under the MIT license.
 
-If you find a bug, please open an issue with:
-
-- OS and version
-- Codex App/CLI version
-- Steps to reproduce
-- Expected vs actual behavior
-
-## Contributing
-
-Contributions are welcome from everyone.
-
-This project is intentionally community-driven. I started it to solve a real workflow pain, and I want to build it together with others who use Codex daily.  
-Feature ideas, bug fixes, UX improvements, docs updates, and platform compatibility work (macOS/Linux) are all welcome.
+For an actively maintained alternative, use [T3 Code](https://github.com/pingdotgg/t3code).
 
 ## Project Structure
 
